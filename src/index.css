@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', 'Noto Sans Telugu', sans-serif;
+    --font-sans: 'DM Sans', 'Noto Sans Telugu', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --hs-primary: #14532d;
+    --hs-primary-hover: #0f3f22;
+    --hs-surface-tint: #f0fdf4;
+    --hs-border: #e2e8e5;
+    --hs-bg: #f6f8f7;
+    --hs-text: #1f2937;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--hs-bg);
+    color: var(--hs-text);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}

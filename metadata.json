@@ -1,0 +1,6 @@
+{
+  "name": "GrameenVyapar AI — Rural Business Advisory & Financial Structuring",
+  "description": "AI-Driven Hyper-Local Business Advisory and Financial Structuring Assistant for Rural Micro-Entrepreneurs with Telugu & English voice support, loss recovery planning, and government scheme guidance.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
